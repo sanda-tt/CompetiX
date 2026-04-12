@@ -1,0 +1,15 @@
+/* App specific styles */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* 页面过渡动画 */
+.page-transition {
+  animation: fadeIn 0.5s ease;
+}
+
+/* 内容区域样式 */
+.content-wrapper {
+  animation: slideIn 0.3s ease;
+}
