@@ -73,8 +73,10 @@ cd CompetiX
 ### 2. 安装依赖
 
 ```bash
-npm install
+npm ci
 ```
+
+仓库已提交 `package-lock.json`；`npm ci` 按锁文件安装，保持本地与其他开发环境的依赖版本一致。
 
 ### 3. 启动开发服务器
 
@@ -87,6 +89,14 @@ npm run dev
 ```bash
 npm run build
 ```
+
+要在本地检查构建产物，构建成功后运行：
+
+```bash
+npm run preview
+```
+
+`preview` 用于本地预览，不是生产部署命令。
 
 ## 使用指南
 
